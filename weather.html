@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio | Weather Dashboard</title>
+  <meta name="description" content="A real-time Weather Dashboard fetching JSON data asynchronously from a public REST API.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header role="banner">
+    <div class="logo">My Weather App</div>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="todo.html">To-Do App</a></li>
+        <li><a href="weather.html" aria-current="page">Weather App</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="weather-heading" style="max-width: 600px; margin: 0 auto;">
+      <h1 id="weather-heading">Real-Time Weather Dashboard</h1>
+      <p>Asynchronous data handling and public REST API integration.</p>
+
+      <!-- Search Box Section -->
+      <form id="weather-form" style="margin-top: 1.5rem; display: flex; gap: 0.5rem;">
+        <div style="flex-grow: 1; display: flex; flex-direction: column;">
+          <label for="city-input" style="position: absolute; left: -10000px;">City Name</label>
+          <input type="text" id="city-input" placeholder="Enter city name (e.g., London, Tokyo)..." required style="width: 100%;">
+        </div>
+        <button type="submit" style="align-self: stretch;">Search</button>
+      </form>
+
+      <!-- Status Messages (Loading / Error UI) -->
+      <div id="status-message" aria-live="polite" style="margin-top: 1rem; font-weight: 500;"></div>
+
+      <!-- Weather Display Container -->
+      <article id="weather-display" style="display: none; margin-top: 1.5rem; padding: 1.5rem; background-color: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px;">
+        <h2 id="display-city" style="color: var(--accent-color);">City Name</h2>
+        <p id="display-desc" style="text-transform: capitalize; color: var(--text-muted); margin-bottom: 1rem;">Clear sky</p>
+        
+        <!-- Live Weather Metrics Grid -->
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: center; margin-top: 1rem;">
+          <div style="background-color: var(--bg-primary); padding: 0.75rem; border-radius: 4px; border: 1px solid var(--border-color);">
+            <div style="font-size: 0.85rem; color: var(--text-muted);">Temperature</div>
+            <div id="metric-temp" style="font-size: 1.25rem; font-weight: bold; margin-top: 0.25rem;">--</div>
+          </div>
+          <div style="background-color: var(--bg-primary); padding: 0.75rem; border-radius: 4px; border: 1px solid var(--border-color);">
+            <div style="font-size: 0.85rem; color: var(--text-muted);">Humidity</div>
+            <div id="metric-humidity" style="font-size: 1.25rem; font-weight: bold; margin-top: 0.25rem;">--</div>
+          </div>
+          <div style="background-color: var(--bg-primary); padding: 0.75rem; border-radius: 4px; border: 1px solid var(--border-color);">
+            <div style="font-size: 0.85rem; color: var(--text-muted);">Wind Speed</div>
+            <div id="metric-wind" style="font-size: 1.25rem; font-weight: bold; margin-top: 0.25rem;">--</div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2026 Varun Tej Velpula. All rights reserved.</p>
+  </footer>
+
+  <script src="weather.js"></script>
+</body>
+</html>
