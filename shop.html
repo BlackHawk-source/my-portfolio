@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+  <li><a href="weather.html">Weather App</a></li>
+  <li><a href="todo.html">To-Do App</a></li>
+  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio | Home</title>
+  <meta name="description" content="Professional portfolio showcasing web development projects, skills, and contact information with high accessibility standards.">
+  <meta name="robots" content="index, follow">
+</head>
+<body>
+
+    <header role="banner">
+    <div class="logo">My Webpage</div>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="todo.html">Task Manager</a></li>
+      <li><a href="weather.html">Weather Engine</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <main class="product-grid" style="display: flex; gap: 20px; padding: 40px;">
+        <div class="product-card" style="border: 1px solid #ccc; padding: 20px; border-radius: 8px;">
+            <img src="images/sticker.png" alt="Dev Sticker" width="150">
+            <h3>Developer Sticker Pack</h3>
+            <p>High-quality die-cut stickers for your laptop.</p>
+            <p><strong>$4.99</strong></p>
+            
+            <button class="snipcart-add-item"
+              data-item-id="dev-sticker-pack"
+              data-item-price="4.99"
+              data-item-url="/shop.html"
+              data-item-description="Laptop sticker bundle for programmers."
+              data-item-image="images/sticker.png"
+              data-item-name="Developer Sticker Pack">
+              Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card" style="border: 1px solid #ccc; padding: 20px; border-radius: 8px;">
+            <img src="images/mug.png" alt="Coffee Mug" width="150">
+            <h3>Code & Coffee Mug</h3>
+            <p>Fuel your late-night debugging sessions.</p>
+            <p><strong>$14.99</strong></p>
+            
+            <button class="snipcart-add-item"
+              data-item-id="code-coffee-mug"
+              data-item-price="14.99"
+              data-item-url="/shop.html"
+              data-item-description="Ceramic 11oz programming mug."
+              data-item-image="images/mug.png"
+              data-item-name="Code & Coffee Mug">
+              Add to Cart
+            </button>
+        </div>
+    </main>
+
+    <script async src="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.js"></script>
+    <div id="snipcart" data-config-modal-style="side" data-api-key="YOUR_SNIPCART_PUBLIC_API_KEY" hidden></div>
+    <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.4.1/default/snipcart.css" />
+</body>
+</html>
